@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Retrospective Summaries - 25th Sept 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --heading-color: #0f172a;
+            --border-color: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            --team1-color: #3b82f6;
+            --team2-color: #f97316;
+            --team3-color: #8b5cf6;
+            --team4-color: #10b981;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .header h1 {
+            font-size: 2.25rem;
+            color: var(--heading-color);
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.125rem;
+            color: #64748b;
+        }
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: -1px;
+        }
+        .tab-button {
+            padding: 12px 24px;
+            border: 1px solid transparent;
+            border-bottom: 1px solid var(--border-color);
+            background: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #64748b;
+            transition: all 0.2s ease-in-out;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .tab-button.active {
+            border-color: var(--border-color);
+            border-bottom-color: var(--card-bg);
+            background-color: var(--card-bg);
+            color: var(--heading-color);
+        }
+        .tab-content {
+            display: none;
+            background: var(--card-bg);
+            padding: 32px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+        .tab-content.active {
+            display: block;
+        }
+        h2 {
+            font-size: 1.75rem;
+            color: var(--card-bg);
+            padding: 12px 20px;
+            border-radius: 6px;
+            margin-top: 0;
+        }
+        h3 {
+            font-size: 1.25rem;
+            color: var(--heading-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-top: 24px;
+        }
+        .team-section[data-team="og"] h2 { background-color: var(--team1-color); }
+        .team-section[data-team="hindi"] h2 { background-color: var(--team2-color); }
+        .team-section[data-team="hustle"] h2 { background-color: var(--team3-color); }
+        .team-section[data-team="social"] h2 { background-color: var(--team4-color); }
+        
+        .insight {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--team1-color);
+            padding: 16px;
+            margin: 20px 0;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .insight-bad {
+            background-color: #fff1f2;
+            border-left: 4px solid #ef4444;
+        }
+        .insight strong { color: var(--heading-color); }
+        
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Team Retrospectives Summary</h1>
+            <p>September 25, 2025</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab('og')">Zero1 OG</button>
+            <button class="tab-button" onclick="openTab('hindi')">Zero1 Hindi</button>
+            <button class="tab-button" onclick="openTab('hustle')">Zero1 Hustle</button>
+            <button class="tab-button" onclick="openTab('social')">Social Team</button>
+        </div>
+
+        <!-- Zero1 OG Section -->
+        <div id="og" class="tab-content active">
+            <div class="team-section" data-team="og">
+                <h2>Zero1 OG</h2>
+                <p>Focused on analyzing AI-generated vs. repurposed content, audience shifts, and refining strategy.</p>
+
+                <h3>Key Performance Metrics</h3>
+                <ul>
+                    <li><strong>📈 Views (Last 14 Days):</strong> 2.4M views with 1.2M engaged views.</li>
+                    <li><strong>🚀 Views (Last 7 Days):</strong> 1.3M views, a <strong>30% increase</strong> week-over-week.</li>
+                    <li><strong>👥 Subscriber Growth (Last 14 Days):</strong> +929 new subscribers.</li>
+                </ul>
+
+                <h3>Content Strategy & Learnings</h3>
+                <div class="insight">
+                    <strong>Key Takeaway:</strong> Content that simply <em>looks</em> AI-generated consistently underperforms, regardless of its actual origin. Visual authenticity is crucial for audience trust and engagement.
+                </div>
+                <ul>
+                    <li><strong>🤖 AI-Generated Shorts:</strong> A mixed bag. Shorts on niche topics ("Ambulance") had high engagement but low views, while those perceived as inauthentic ("Adidas & Puma") failed entirely.</li>
+                    <li><strong>♻️ Repurposed (RP) Shorts:</strong> This format shows potential and has been the focus for the past two weeks, successfully converting casual viewers into regular ones.</li>
+                    <li><strong>🎯 Content Buckets:</strong> The strategy will focus on four key areas: <strong>Brand case studies</strong>, <strong>Current events</strong>, <strong>Evergreen money concepts</strong>, and <strong>Pop culture decodes</strong>.</li>
+                </ul>
+
+                <h3>Audience Behavior Insights</h3>
+                <p>There was a significant and positive shift in audience composition from August to September.</p>
+                <ul>
+                    <li><strong>📉 New Viewers:</strong> Decreased from 61.7% to <strong>53.5%</strong>.</li>
+                    <li><strong>📈 Casual Viewers:</strong> Increased from 30.0% to <strong>36.1%</strong>.</li>
+                    <li><strong>📈 Regular Viewers:</strong> Increased from 8.3% to <strong>10.5%</strong>.</li>
+                    <li><strong>Hypothesis:</strong> The consistent format of repurposed shorts brought casual viewers back. The next step is to target <strong>trending topics</strong> to attract new viewers.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Zero1 Hindi Section -->
+        <div id="hindi" class="tab-content">
+            <div class="team-section" data-team="hindi">
+                <h2>Zero1 Hindi</h2>
+                <p>This channel saw explosive growth by doubling down on proven content formats and analyzing what drives subscriptions versus views.</p>
+
+                <h3>Key Performance Metrics</h3>
+                <ul>
+                    <li><strong>💥 Overall Growth (Last 28 Days):</strong> Hit an impressive <strong>11.2M views</strong> and gained <strong>+3.3K subscribers</strong>.</li>
+                    <li><strong>⚡ Recent Performance (Sep 9-23):</strong> Generated <strong>7.8M views</strong>, more than doubling the previous two-week period.</li>
+                </ul>
+                
+                <h3>Content Strategy & Learnings</h3>
+                <div class="insight">
+                    <strong>Key Takeaway:</strong> Content focused on specific Indian cities, public transport, and topics invoking a sense of "Pride" are highly effective for both views and subscriber conversion.
+                </div>
+                <ul>
+                    <li><strong>🏆 Top Performing Content:</strong> Location-specific shorts were massive hits. "LAVASA: INDIA Ka Ghost CITY!" was the top performer with <strong>3.1M views</strong>, leading to the creation of a new "Public Transport" sub-category.</li>
+                    <li><strong>👎 Underperforming Content:</strong> Shorts on <strong>ChatGPT</strong> and the <strong>Surat Diamond industry</strong> failed to gain traction.</li>
+                    <li class="insight-bad"><strong>Failed Experiment - Translating Views:</strong> An attempt to convert short-form views to long-form views was unsuccessful, with a mere 0.2% conversion rate. This is no longer a priority.</li>
+                    <li><strong>Subscriber Conversion Insight:</strong> The team found that "Pride" category content (e.g., Mumbai Dabbawalas) converts viewers to subscribers more effectively than "Sensation" based topics.</li>
+                </ul>
+
+                <h3>Future Strategy</h3>
+                <ul>
+                    <li>Continue focusing on <strong>city/state-specific</strong> content and the new <strong>public transport</strong> bucket.</li>
+                    <li>Improve production quality for business case studies, as initial tests showed retention issues.</li>
+                    <li>Double down on topics that evoke <strong>pride</strong> to drive subscriber growth.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Zero1 Hustle Section -->
+        <div id="hustle" class="tab-content">
+            <div class="team-section" data-team="hustle">
+                 <h2>Zero1 Hustle</h2>
+                <p>This retro focused on influencer-led content, the diminishing returns of repetitive formats, and experiments with new editing styles.</p>
+
+                <h3>Key Performance Metrics</h3>
+                 <ul>
+                    <li>The channel's performance dipped from <strong>13.2M views</strong> in the first half of the month to <strong>10.1M views</strong> in the second half.</li>
+                    <li>Content buckets like <strong>"Money & Me"</strong> and <strong>"Founder Effups"</strong> remained the top performers.</li>
+                </ul>
+
+                <h3>Content Learnings & Atomic Content</h3>
+                <div class="insight">
+                    <strong>Key Takeaway:</strong> Reusing the same clip for multiple shorts ("Atomic Content") leads to a sharp decline in views after the first viral hit. The first piece captures the vast majority of audience attention.
+                </div>
+                 <ul>
+                     <li><strong>Example:</strong> A series on Raj Shamani's sneakers saw views drop from <strong>4.24M</strong> on the first short to <strong>161K</strong> on the second and just <strong>32K</strong> on the third.</li>
+                </ul>
+
+                <h3>Characteristics of Top-Performing Shorts</h3>
+                <ul>
+                    <li><strong>⏱️ Short Duration:</strong> The most successful shorts were <strong>under 18 seconds</strong>.</li>
+                    <li><strong>🔥 High Engagement:</strong> They achieved an Average Percentage Viewed (APV) of over <strong>100%</strong> and a Stayed to Watch (STV) rate of over <strong>70%</strong>.</li>
+                    <li><strong>🎨 New Experiments:</strong> The team successfully used new <strong>visual hooks, background music, and graphics</strong> to increase engagement.</li>
+                </ul>
+                
+                <h3>Future Plans</h3>
+                <ul>
+                    <li>The team will pivot to work on "Varsity" and create a content backup by October 10th.</li>
+                    <li>A <strong>"Girlboss 2.0"</strong> series is planned, with high-profile potential guests.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Social Team Section -->
+        <div id="social" class="tab-content">
+             <div class="team-section" data-team="social">
+                <h2>Social Team</h2>
+                <p>Analyzed what drives high engagement on Instagram to create a powerful framework for sharable content.</p>
+
+                <h3>Top Performing Content</h3>
+                 <ul>
+                    <li><strong>🏆 Static/Carousel Post:</strong> The top post, "How being rich should be measured," achieved a massive <strong>518K reach</strong> and a <strong>6% engagement rate (ER)</strong>.</li>
+                    <li><strong>😂 Meme Post:</strong> A meme about delivery app fees also performed exceptionally well, with a <strong>7.72% ER</strong>.</li>
+                    <li><strong>🎬 Reels:</strong> Reels reached up to <strong>417K views</strong> on the Zero1 account and an even higher ER (up to <strong>4%</strong>) on Prateek's personal account.</li>
+                </ul>
+
+                <h3>A Framework for Sharable Content</h3>
+                <div class="insight">
+                    <strong>Key Takeaway:</strong> The most engaging content taps into universal human emotions and experiences. The team has codified this into a repeatable framework for success.
+                </div>
+                <ul>
+                    <li><strong>😤 Shared Frustration:</strong> Focus on common, relatable annoyances (e.g., delivery fees).</li>
+                    <li><strong>😇 Moral High Ground:</strong> Create posts that make the audience feel validated and smart (e.g., "how being rich should be measured").</li>
+                    <li><strong>🤔 Divide the Audience / Gamify:</strong> Encourage interaction by presenting a choice or poll to prompt engagement.</li>
+                </ul>
+
+                <h3>Next Steps</h3>
+                <ul>
+                    <li>Focus on creating more <strong>Original Reels</strong>, including aesthetic quote videos and employee perspectives.</li>
+                    <li>Ensure all posts provide clear <strong>value to the user</strong>, whether informational or emotional.</li>
+                    <li>Bring back regular ideation meetings to generate more content that fits this successful framework.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openTab(tabName) {
+            var i;
+            var tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            var tablinks = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            document.getElementById(tabName).style.display = "block";
+            event.currentTarget.className += " active";
+        }
+    </script>
+
+</body>
+</html>
+
